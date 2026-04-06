@@ -4,6 +4,7 @@ profesor: Pretzel
 año: 2° Año
 cuatrimestre: 1° Cuatrimestre 2026
 estado: cursando
+horario: Jueves 17:55 - 19:25
 tags: [facultad, 2do-año, iot]
 ---
 

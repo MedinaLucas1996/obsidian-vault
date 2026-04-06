@@ -4,6 +4,7 @@ profesor: Cabrera
 año: 2° Año
 cuatrimestre: 1° Cuatrimestre 2026
 estado: cursando
+horario: Viernes 17:55 - 20:05
 tags: [facultad, 2do-año, sistemas]
 ---
 

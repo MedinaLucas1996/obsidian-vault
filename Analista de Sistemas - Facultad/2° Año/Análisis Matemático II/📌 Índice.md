@@ -4,6 +4,7 @@ profesor: Villalba
 año: 2° Año
 cuatrimestre: 1° Cuatrimestre 2026
 estado: cursando
+horario: Martes 17:15 - 18:45
 tags: [facultad, 2do-año, matematica]
 ---
 

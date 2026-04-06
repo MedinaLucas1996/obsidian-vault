@@ -4,6 +4,7 @@ profesor: Altamarano
 año: 2° Año
 cuatrimestre: 1° Cuatrimestre 2026
 estado: cursando
+horario: Jueves 18:45 - 20:05
 tags: [facultad, 2do-año, bases-de-datos]
 ---
 

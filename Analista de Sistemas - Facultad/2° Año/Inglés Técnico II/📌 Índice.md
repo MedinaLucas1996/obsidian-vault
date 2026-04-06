@@ -4,6 +4,7 @@ profesor: Rosenstock
 año: 2° Año
 cuatrimestre: 1° Cuatrimestre 2026
 estado: cursando
+horario: Miércoles 18:45 - 20:05
 tags: [facultad, 2do-año, ingles]
 ---
 

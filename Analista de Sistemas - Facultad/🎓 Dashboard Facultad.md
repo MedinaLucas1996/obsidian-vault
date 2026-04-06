@@ -42,15 +42,9 @@ LIMIT 10
 
 ## Navegación Rápida
 
-| Materia | Horario |
-|---|---|
-| [[2° Año/Programación Web I/📌 Índice\|Programación Web I]] | Lunes |
-| [[2° Año/Análisis Matemático II/📌 Índice\|Análisis Matemático II]] | Martes |
-| [[2° Año/Internet de las Cosas/📌 Índice\|Internet de las Cosas]] | Jueves |
-| [[2° Año/Sistemas Operativos/📌 Índice\|Sistemas Operativos]] | Viernes |
-| [[2° Año/Análisis y Diseño de Sistemas/📌 Índice\|Análisis y Diseño de Sistemas]] | Lunes |
-| [[2° Año/Programación II/📌 Índice\|Programación II]] | Mar a Vie |
-| [[2° Año/Inglés Técnico II/📌 Índice\|Inglés Técnico II]] | Miércoles |
-| [[2° Año/Sistema de Base de Datos/📌 Índice\|Sistema de Base de Datos]] | Jueves |
-| [[2° Año/Metodología y Desarrollo Software/📌 Índice\|Metodología y Desarrollo Software]] | Lunes |
-| [[2° Año/Filosofía de la Ciencia y la Tecnología/📌 Índice\|Filosofía de la Ciencia y la Tecnología]] | Miércoles |
+```dataview
+TABLE materia AS "Materia", horario AS "Horario", profesor AS "Profesor"
+FROM "Analista de Sistemas - Facultad/2° Año"
+WHERE materia != null AND horario != null
+SORT materia ASC
+```

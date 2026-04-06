@@ -1,0 +1,61 @@
+{
+  "templates_folder": "Analista de Sistemas - Facultad/_Templates",
+  "templates_pairs": [
+    ["", ""]
+  ],
+  "trigger_on_file_creation": false,
+  "auto_jump_to_cursor": true,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "Analista de Sistemas - Facultad/2° Año/Programación Web I/Clases",
+      "template": "Analista de Sistemas - Facultad/_Templates/📝 Clase.md"
+    },
+    {
+      "folder": "Analista de Sistemas - Facultad/2° Año/Análisis Matemático II/Clases",
+      "template": "Analista de Sistemas - Facultad/_Templates/📝 Clase.md"
+    },
+    {
+      "folder": "Analista de Sistemas - Facultad/2° Año/Análisis y Diseño de Sistemas/Clases",
+      "template": "Analista de Sistemas - Facultad/_Templates/📝 Clase.md"
+    },
+    {
+      "folder": "Analista de Sistemas - Facultad/2° Año/Filosofía de la Ciencia y la Tecnología/Clases",
+      "template": "Analista de Sistemas - Facultad/_Templates/📝 Clase.md"
+    },
+    {
+      "folder": "Analista de Sistemas - Facultad/2° Año/Inglés Técnico II/Clases",
+      "template": "Analista de Sistemas - Facultad/_Templates/📝 Clase.md"
+    },
+    {
+      "folder": "Analista de Sistemas - Facultad/2° Año/Internet de las Cosas/Clases",
+      "template": "Analista de Sistemas - Facultad/_Templates/📝 Clase.md"
+    },
+    {
+      "folder": "Analista de Sistemas - Facultad/2° Año/Metodología y Desarrollo Software/Clases",
+      "template": "Analista de Sistemas - Facultad/_Templates/📝 Clase.md"
+    },
+    {
+      "folder": "Analista de Sistemas - Facultad/2° Año/Programación II/Clases",
+      "template": "Analista de Sistemas - Facultad/_Templates/📝 Clase.md"
+    },
+    {
+      "folder": "Analista de Sistemas - Facultad/2° Año/Sistema de Base de Datos/Clases",
+      "template": "Analista de Sistemas - Facultad/_Templates/📝 Clase.md"
+    },
+    {
+      "folder": "Analista de Sistemas - Facultad/2° Año/Sistemas Operativos/Clases",
+      "template": "Analista de Sistemas - Facultad/_Templates/📝 Clase.md"
+    }
+  ],
+  "syntax_highlighting": true,
+  "enabled_templates_hotkeys": [
+    "Analista de Sistemas - Facultad/_Templates/📝 Clase.md",
+    "Analista de Sistemas - Facultad/_Templates/📖 Parcial.md",
+    "Analista de Sistemas - Facultad/_Templates/📋 Trabajo Práctico.md"
+  ],
+  "startup_templates": [""]
+}

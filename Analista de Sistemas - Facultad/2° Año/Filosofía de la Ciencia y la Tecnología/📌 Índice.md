@@ -4,6 +4,7 @@ profesor: Maidana
 año: 2° Año
 cuatrimestre: 1° Cuatrimestre 2026
 estado: cursando
+horario: Miércoles 20:15 - 21:35
 tags: [facultad, 2do-año, filosofia]
 ---
 

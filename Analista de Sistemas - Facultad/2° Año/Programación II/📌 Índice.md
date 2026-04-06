@@ -4,7 +4,8 @@ profesor: Altamarano
 año: 2° Año
 cuatrimestre: 1° Cuatrimestre 2026
 estado: cursando
-tags: [facultad, 2do-año, programacion]
+horario: Martes a Viernes 18:45 - 20:05
+tags: [facultad, 2do-año, programacion-ii]
 ---
 
 # Programación II

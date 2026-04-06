@@ -4,7 +4,8 @@ profesor: Silva
 año: 2° Año
 cuatrimestre: 1° Cuatrimestre 2026
 estado: cursando
-tags: [facultad, 2do-año, programacion]
+horario: Lunes 16:35 - 18:45
+tags: [facultad, 2do-año, programacion-web]
 ---
 
 # Programación Web I
